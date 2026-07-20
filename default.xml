@@ -33,12 +33,8 @@
   <project path="device/xiaomi/Mi8953"        name="android_device_xiaomi_Mi8953"        groups="device" remote="mika" revision="lineage-22.2"/>
   <project path="vendor/xiaomi/Mi8953"        name="proprietary_vendor_xiaomi_Mi8953"    groups="device" remote="mika" revision="lineage-22.2"/>
 
-  <!-- kernel-vince-ysl-k4.19 -->
-  <project path="kernel/xiaomi/msm8953"        name="msm-4.19"    groups="device" remote="kaguya" revision="unified"/>
-  <project path="kernel/xiaomi/msm8953/arch/arm64/boot/dts/vendor-legacy"        name="kernel_devicetree_msm-4.19"    groups="device" remote="kaguya" revision="main"/>
-  <project path="kernel/xiaomi/msm8953/drivers/staging/prima"        name="vendor_qcom_opensource_wlan_prima"    groups="device" remote="mi-thorium" revision="wlan/LA.UM.9.6.4/mithorium/master"/>
-  <project path="kernel/xiaomi/msm8953/techpack/xiaomi-titanium"        name="kernel_techpack_xiaomi-titanium"    groups="device" remote="kaguya" revision="techpack/titanium/4.19/master"/>
-  <project path="kernel/xiaomi/msm8953/techpack/audio-legacy"        name="kernel_techpack_audio-legacy"    groups="device" remote="kaguya" revision="latest"/>
+  <!-- kernel-mi8953 -->
+  <project path="kernel/xiaomi/msm8953"        name="android_kernel_xiaomi-Mi8953"    groups="device" remote="mika" revision="lineage-20"/>
 
   <!-- extra -->
   <project path="vendor/lineage-priv" name="vendor_extra" remote="alice" revision="14" />
