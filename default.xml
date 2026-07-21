@@ -21,8 +21,8 @@
             fetch="https://github.com/lineageos"
             revision="lineage-20.0" />
 
-  <!-- Common -->
-  <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common"     groups="device" remote="mika" revision="a15_qpr2/master" />
+ <!-- Common -->
+  <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common"     groups="device" remote="alice" revision="lineage-23.2" />
   <project path="vendor/xiaomi/mithorium-common" name="proprietary_vendor_xiaomi_mithorium-common" groups="device" remote="alice" revision="lineage-22.2" />
   <project path="vendor/xiaomi/mithorium-common-graphics" name="proprietary_vendor_xiaomi_mithorium-common-graphics" groups="device" remote="mi-thorium" revision="a15_qpr2/master"/>
 
@@ -33,13 +33,13 @@
   <project path="device/xiaomi/Mi8953"        name="android_device_xiaomi_Mi8953"        groups="device" remote="mika" revision="lineage-22.2"/>
   <project path="vendor/xiaomi/Mi8953"        name="proprietary_vendor_xiaomi_Mi8953"    groups="device" remote="mika" revision="lineage-22.2"/>
 
-  <!-- kernel-mi8953 -->
-  <project path="kernel/xiaomi/msm8953"        name="android_kernel_xiaomi-Mi8953"    groups="device" remote="mika" revision="lineage-20"/>
+  <!-- mi8953-k4.19 -->
+  <project path="kernel/xiaomi/msm8953"        name="msm-4.19"    groups="device" remote="kaguya" revision="mi8953/latest"/>
 
   <!-- extra -->
   <project path="vendor/lineage-priv" name="vendor_extra" remote="alice" revision="14" />
 
-   <!-- Hardware -->
+ <!-- Hardware -->
   <project path="hardware/mithorium/common" name="android_hardware_mithorium_common" groups="device" remote="mi-thorium" revision="lineage">
     <linkfile src="_Android.mk" dest="hardware/mithorium/Android.mk" />
     <linkfile src="mithorium_qcom_hals.mk" dest="hardware/mithorium/mithorium_qcom_hals.mk" />
@@ -56,8 +56,8 @@
   </project>
 
  <!-- Hardware - display-commonsys-intf -->
-  <project path="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/display" name="LineageOS/android_vendor_qcom_opensource_display-commonsys-intf" groups="qcom,pdk-qcom"/>
-  <project path="hardware/mithorium/display/lineage-21.0-caf-msm8953/display" name="LineageOS/android_vendor_qcom_opensource_display-commonsys-intf" groups="qcom,pdk-qcom"/>
+  <project path="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/display" name="android_vendor_qcom_opensource_display-commonsys-intf" groups="qcom,pdk-qcom" remote="los" revision="lineage-23.2"/>
+  <project path="hardware/mithorium/display/lineage-21.0-caf-msm8953/display" name="android_vendor_qcom_opensource_display-commonsys-intf" groups="qcom,pdk-qcom" remote="los" revision="lineage-23.2"/>/>
 
  <!-- Hardware - LA.UM.8.6.2 -->
   <project path="hardware/mithorium/display/LA.UM.8.6.2.r1-09500-89xx.0/display" name="android_hardware_qcom_display_mithorium" groups="device" remote="mi-thorium" revision="mithorium/LA.UM.8.6.2.r1-09500-89xx.0"/>
@@ -68,6 +68,7 @@
   <project path="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/hal" name="android_hardware_qcom_display_mithorium" groups="device" remote="mi-thorium" revision="mithorium/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0"/>
 
  <!-- Hardware - LineageOS (based on LA.UM.10.6.2 tags) -->
-  <project path="hardware/mithorium/media/lineage-21.0-caf-msm8953/hal" name="LineageOS/android_hardware_qcom_media" groups="qcom,pdk-qcom" revision="lineage-21.0-caf-msm8953" />
-  <project path="hardware/mithorium/display/lineage-21.0-caf-msm8953/hal" name="LineageOS/android_hardware_qcom_display" groups="pdk-qcom,qcom,qcom_display" revision="lineage-21.0-caf-msm8953" />
+  <project path="hardware/mithorium/media/lineage-21.0-caf-msm8953/hal" name="android_hardware_qcom_media" groups="qcom,pdk-qcom" remote="los" revision="lineage-21.0-caf-msm8953" />
+  <project path="hardware/mithorium/display/lineage-21.0-caf-msm8953/hal" name="android_hardware_qcom_display" groups="pdk-qcom,qcom,qcom_display" remote="los" revision="lineage-21.0-caf-msm8953" />
+
 </manifest>
